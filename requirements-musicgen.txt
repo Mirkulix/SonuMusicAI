@@ -1,0 +1,8 @@
+# Optional: MusicGen (AudioCraft)
+# Achtung: Unter Windows kann das je nach CUDA/PyTorch/Compiler zickig sein.
+# Unter WSL2 (Ubuntu) klappt es meist besser.
+
+audiocraft
+torch
+torchaudio
+

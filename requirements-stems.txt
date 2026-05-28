@@ -1,0 +1,3 @@
+# Optional: Stem-Separation via Demucs
+# Installation kann groß sein (torch/torchaudio).
+demucs
